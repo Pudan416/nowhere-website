@@ -26,4 +26,4 @@ GitHub Pages publishes the repository root from `main`. Run `python3 scripts/che
 
 ## Website analytics
 
-The site uses a GA4 web stream (`G-HX6C8CTSVR`) for `https://nowhere.pudan.me`. Every HTML page loads the shared `analytics.js`; optional analytics stay off until a visitor chooses “Allow analytics”. The choice can be changed with “Cookie settings” in the footer. GA4 Enhanced Measurement records page views, scrolls, and outbound link clicks after consent. The Google tag is loaded once per page and can be checked in Analytics Realtime.
+The site counts page views and clicks to Nowhere in the App Store using counts.js. Register each new static page code with the shared counter. No per-visitor records are kept.
